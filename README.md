@@ -10,7 +10,7 @@ Studienportfolio (IU, „Projekt: Software Engineering“). Die verbindlichen Vo
 
 ## Voraussetzungen
 
-- Windows 10 oder 11 (64 Bit)
+- Windows 11 (64 Bit); Windows 10 wird technisch unterstützt, ist aber nicht getestet
 - Zum Ausführen: [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) (x64)
 - Zum Bauen: .NET 10 SDK
 
@@ -47,7 +47,8 @@ Befehl oben neu zu erzeugen. Zum Starten genügt die installierte .NET 10 Deskto
 
 ### Schnellstart im Demo-Modus (ohne eigenes System)
 
-1. Morphix starten. Beim ersten Start legt Morphix das Profil **„Demo – Musterwerk Anwendungsserver“** an
+1. Morphix starten (`release\Morphix.App.exe`). Da Morphix nicht digital signiert ist, warnt Windows beim ersten Start vor einem
+   unbekannten Herausgeber; die Warnung mit „Ausführen“ bzw. „Weitere Informationen“ → „Trotzdem ausführen“ bestätigen. Beim ersten Start legt Morphix das Profil **„Demo – Musterwerk Anwendungsserver“** an
    und wählt es aus. In der Kopfleiste erscheint der Hinweis „Demo-Modus“.
 2. Der Zeitraum steht auf den letzten 7 Tagen. **„Analyse starten“** klicken; ein Fortschrittsbalken läuft.
 3. Im **Dashboard** erscheinen die Kennzahlen (Fehler, gestoppte kritische Dienste, fehlgeschlagene
@@ -83,7 +84,7 @@ ob Dateien übersprungen werden mussten (z. B. gesperrte). Unlesbare Dateien sto
 |---|---|
 | **Dashboard** | Kennzahlen, ein Diagramm der Fehler pro Stunde (bis 48 Stunden) bzw. pro Tag (gestapelt: kritisch und Fehler) und die fünf häufigsten Fehlergruppen. „Bericht erstellen“ führt zur Berichtsansicht. |
 | **Logs und Fehler** | Fehlergruppen mit Anzahl sowie erstem und letztem Auftreten. Filter nach Schweregrad, Suchbegriff (höchstens 200 Zeichen) und Zeitraum wirken sofort. Doppelklick auf eine Gruppe zeigt ihre Einträge. Ereignisse der Ereignisanzeige erscheinen mit der Quelle „Ereignisanzeige“. |
-| **Dienste** | Status und Starttyp der Profildienste, alle 5 Sekunden aktualisiert. Ein gestoppter kritischer Dienst ist rot. **Starten**, **Stoppen**, **Neustarten** erfordern Administratorrechte und eine Bestätigung und gelten nur für Dienste des Profils. Ohne Administratorrechte ist die Ansicht nur lesend. Das **Aktionsprotokoll** unter den Schaltflächen listet jede Dienstaktion mit Zeit, Benutzer, Dienst und Ergebnis (Datei `%AppData%Morphixktionen.jsonl`). |
+| **Dienste** | Status und Starttyp der Profildienste, alle 5 Sekunden aktualisiert. Ein gestoppter kritischer Dienst ist rot. **Starten**, **Stoppen**, **Neustarten** erfordern Administratorrechte und eine Bestätigung und gelten nur für Dienste des Profils. Ohne Administratorrechte ist die Ansicht nur lesend. Das **Aktionsprotokoll** unter den Schaltflächen listet jede Dienstaktion mit Zeit, Benutzer, Dienst und Ergebnis (Datei `%AppData%\Morphix\aktionen.jsonl`). |
 | **Aufgaben** | Letzter Lauf, Ergebnis und nächster Lauf der Profilaufgaben. Eine Aufgabe mit letztem Ergebniscode ungleich 0 ist rot (fehlgeschlagen). |
 | **Bericht** | Vorschau des Support-Berichts, Option **„Sensible Daten maskieren“**, **„Als ZIP exportieren“** und **„Im Browser öffnen“**. |
 
